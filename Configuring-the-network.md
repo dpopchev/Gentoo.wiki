@@ -1,4 +1,8 @@
+## Main
+
 [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Networking)
+
+## Setup interface
 
 Applicable if installation using minimal .
 
