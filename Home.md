@@ -9,4 +9,5 @@ Main resources:
 - [Gentoo installation alternatives](https://wiki.gentoo.org/wiki/Installation_alternatives)
 
 ToC:
-[Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
+1. [Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
+1. Preparing the disks 
