@@ -1,5 +1,3 @@
-# Configuring the network 
-
 [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Networking)
 
 Applicable if installation using minimal .
