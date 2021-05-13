@@ -13,3 +13,4 @@ Main resources:
 1. [Preparing the disks](https://github.com/dpopchev/Gentoo/wiki/Preparing-the-disks)
 1. [Install stage tarball](https://github.com/dpopchev/Gentoo/wiki/Install-stage-tarball)
 1. [Installing the Gentoo base system](https://github.com/dpopchev/Gentoo/wiki/Installing-the-Gentoo-base-system)
+1. [Portage config](https://github.com/dpopchev/Gentoo/wiki/Portage-config)
