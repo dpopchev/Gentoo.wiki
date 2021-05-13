@@ -11,3 +11,4 @@ Main resources:
 ToC:
 1. [Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
 1. [Preparing the disks](https://github.com/dpopchev/Gentoo/wiki/Preparing-the-disks)
+1. [Install stage tarball](https://github.com/dpopchev/Gentoo/wiki/Install-stage-tarball)
