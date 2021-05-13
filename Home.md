@@ -7,3 +7,6 @@ Main resources:
 - [Gentoo downloads](https://www.gentoo.org/downloads/)
 - [Gentoo mirrors](https://www.gentoo.org/downloads/mirrors)
 - [Gentoo installation alternatives](https://wiki.gentoo.org/wiki/Installation_alternatives)
+
+ToC:
+[Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
