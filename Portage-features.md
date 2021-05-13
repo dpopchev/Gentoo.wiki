@@ -19,3 +19,7 @@ FEATURE="${FEATURE} candy"
 FEATURE="${FEATURE} downgrade-backup"
 FEATURE="${FEATURE} unmerge-backup"
 ```
+
+**NOTE:** 
+- interesting to implement `buildpkg` or `buildsyspkg`
+- [A note on build package emerge counterpart: enabling feature will prevent emerge **--ignore-default-opts** take effect](https://forums.gentoo.org/viewtopic-t-1075024-start-0.html)
