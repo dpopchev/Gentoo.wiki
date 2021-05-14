@@ -66,3 +66,7 @@ Main resources:
 ### [Microcode](https://github.com/dpopchev/Gentoo/wiki/Microcode)
 ### [Sound](https://github.com/dpopchev/Gentoo/wiki/ALSA)
 ### [Bluetooth](https://github.com/dpopchev/Gentoo/wiki/Bluetooth)
+
+### [Compile and install](https://github.com/dpopchev/Gentoo/wiki/Compile-and-install)
+
+## Configure the system
