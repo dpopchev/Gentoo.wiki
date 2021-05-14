@@ -1,0 +1,9 @@
+- `?` -- Option description and tips/Help
+- `up/down/left/right/PgUp/pgDn` -- navigate through the kernel features and menuconfig commands
+- `Esc+Esc` -- exit or cancel command
+- `Enter` -- activate command, or expand a branch 
+- `y` -- compile and include this feature inside of the kernel
+- `m` -- compile this feature as a module, separate from the kernel
+- `n` -- do not compile feature
+- `/` -- search configuration parameter;
+    - `0-9` -- after search, jump to the config option the number is poinitnig
