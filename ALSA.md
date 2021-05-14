@@ -1,1 +1,0 @@
-[Gentoo wiki](https://wiki.gentoo.org/wiki/ALSA)

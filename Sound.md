@@ -1,0 +1,2 @@
+- [ALSA](https://wiki.gentoo.org/wiki/ALSA)
+- [PulseAudio](https://wiki.gentoo.org/wiki/PulseAudio)
