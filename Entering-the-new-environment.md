@@ -14,7 +14,7 @@
   export PS1="(chroot) $PS1" 
   ```
 
-[Mounting partitions to end points](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Base#Mounting_the_boot_partition)
+[Mounting partitions to mount points](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Base#Mounting_the_boot_partition)
 ```bash
 mount /dev/sda1 /boot
 ```
