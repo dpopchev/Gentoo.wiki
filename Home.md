@@ -13,6 +13,9 @@ Main resources:
 ### [Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
 
 ### [Preparing the disks](https://github.com/dpopchev/Gentoo/wiki/Preparing-the-disks)
+- [Partitioning](https://github.com/dpopchev/Gentoo/wiki/Partitioning)
+- [Create filesystems](https://github.com/dpopchev/Gentoo/wiki/Create-filesystems)
+- [Root and swap](https://github.com/dpopchev/Gentoo/wiki/Root-and-swap-partition)
 
 ### [Install stage tarball](https://github.com/dpopchev/Gentoo/wiki/Install-stage-tarball)
 
