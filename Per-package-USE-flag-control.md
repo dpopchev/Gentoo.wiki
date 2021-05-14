@@ -4,6 +4,5 @@
 Since [`emerge` option --autounmask-write writes autounmask features into the corresponding config files. If the corresponding package.* is a directory, changes are written to the lexicographically last file in this directory.](https://wiki.gentoo.org/wiki/Knowledge_Base:Autounmask-write)
 
 ```bash
-touch /etc/portage/package.use/zzzzzz-autounmask
-touch /etc/portage/package.mask/zzzzzz-autounmask
+for d in /etc/portage/package.*; do touch $d/zzz_autounmask; done
 ```
