@@ -50,5 +50,7 @@ Main resources:
 
 #### [General tools](https://github.com/dpopchev/Gentoo/wiki/General-tools)
 
-#### [Update world](https://github.com/dpopchev/Gentoo/wiki/Update-world)
+#### [Package sets](https://github.com/dpopchev/Gentoo/wiki/Package-sets)
+
+#### [Update world set](https://github.com/dpopchev/Gentoo/wiki/Update-world)
 
