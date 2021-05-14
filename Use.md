@@ -1,1 +1,2 @@
-[Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Base#Configuring_the_USE_variable)
+- [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Base#Configuring_the_USE_variable)
+- [use flag index](https://www.gentoo.org/support/use-flags/)
