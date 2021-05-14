@@ -29,7 +29,7 @@ wget ${TARBALL_LINK}
 
 ### Unpack tarball
 
-[Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Stage#Setting_the_date_and_time)
+[Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Stage#Unpacking_the_stage_tarball)
 
 - Gentoo live cd
   ```bash
