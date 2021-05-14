@@ -1,0 +1,3 @@
+```bash
+emerge -av vim
+```
