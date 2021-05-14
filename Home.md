@@ -46,6 +46,8 @@ Main resources:
 
 #### [Profile](https://github.com/dpopchev/Gentoo/wiki/Profile)
 
+#### [Per package USE flag control](https://github.com/dpopchev/Gentoo/wiki/Per-package-USE-flag-control)
+
 #### [General tools](https://github.com/dpopchev/Gentoo/wiki/General-tools)
 
 #### [Update world](https://github.com/dpopchev/Gentoo/wiki/Update-world)
