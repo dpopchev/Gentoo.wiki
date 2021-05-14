@@ -57,3 +57,6 @@ Main resources:
 ## Kernel config
 
 ### [Getting started](https://github.com/dpopchev/Gentoo/wiki/Getting-started)
+### [Hardware detection](https://github.com/dpopchev/Gentoo/wiki/Hardware-detection-tools)
+### [Live CD module look up](https://github.com/dpopchev/Gentoo/wiki/Live-CD-loaded-modules-look-up)
+### [Menuconfig navigation](https://github.com/dpopchev/Gentoo/wiki/Menuconfig-navigation)
