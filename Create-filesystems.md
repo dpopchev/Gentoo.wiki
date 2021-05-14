@@ -1,6 +1,5 @@
-[Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Disks#Partitioning_the_disk_with_GPT_for_UEFI)
+[`parted` does not create filesystems, only uses the info to optimize partitions.](https://wiki.archlinux.org/title/Parted#Partition_schemes)
 
-`parted` does not create filesystems, only uses the info to optimize parttions. See handbook link above.
 
 ```bash
 mkfs.vfat -F 32 /dev/sda1   # efi
