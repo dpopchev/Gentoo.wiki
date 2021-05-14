@@ -53,3 +53,7 @@ Main resources:
 ### [Package sets](https://github.com/dpopchev/Gentoo/wiki/Package-sets)
 
 ### [Update world set](https://github.com/dpopchev/Gentoo/wiki/Update-world)
+
+## Kernel config
+
+### [Getting started](https://github.com/dpopchev/Gentoo/wiki/Getting-started)
