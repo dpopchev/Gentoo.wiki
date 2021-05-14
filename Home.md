@@ -62,3 +62,7 @@ Main resources:
 ### [Menuconfig navigation](https://github.com/dpopchev/Gentoo/wiki/Menuconfig-navigation)
 ### [Minimum required options](https://github.com/dpopchev/Gentoo/wiki/Required-options)
 ### [USB support](https://github.com/dpopchev/Gentoo/wiki/USB-support)
+### [Multiprocessors](https://github.com/dpopchev/Gentoo/wiki/Multiprocessors)
+### [Microcode](https://github.com/dpopchev/Gentoo/wiki/Microcode)
+### [Sound](https://github.com/dpopchev/Gentoo/wiki/ALSA)
+### [Bluetooth](https://github.com/dpopchev/Gentoo/wiki/Bluetooth)
