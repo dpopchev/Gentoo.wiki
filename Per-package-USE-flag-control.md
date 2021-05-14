@@ -6,3 +6,7 @@ Since [`emerge` option --autounmask-write writes autounmask features into the co
 ```bash
 for d in /etc/portage/package.*; do touch $d/zzz_autounmask; done
 ```
+
+FAQ
+- [Cleaning package.* from unused entries](https://wiki.gentoo.org/wiki/User:Tillschaefer/cleanup_package)
+- [Find obsolete USE flags in package.use](https://forums.gentoo.org/viewtopic-t-897206-start-11.html)
