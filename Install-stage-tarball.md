@@ -1,8 +1,6 @@
-# Main resources
-
 [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Stage)
 
-## Update date and time
+### Update date and time
 
 [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Stage#Setting_the_date_and_time)
 
@@ -17,7 +15,7 @@ If the live medium is somehow off.
   ntpd -q -g
   ```
 
-## Download tarball
+### Download tarball
 
 - [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Stage#Choosing_a_stage_tarball)
 - [stage3 for amd64, openrc, multilib](https://bouncer.gentoo.org/fetch/root/all/releases/amd64/autobuilds/20210509T214503Z/stage3-amd64-20210509T214503Z.tar.xz)
@@ -29,7 +27,7 @@ wget ${LINK}
 
 [Verify and validate](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Stage#Verifying_and_validating)
 
-## Unpack tarball
+### Unpack tarball
 
 [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Stage#Setting_the_date_and_time)
 
