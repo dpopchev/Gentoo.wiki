@@ -1,4 +1,4 @@
-[make conf wiki](https://devmanual.gentoo.org/eclass-reference/make.conf/index.html#index)
+[make conf wiki](https://devmanual.gentoo.org/eclass-reference/make.conf/index.html)
 
 Features:
 - `candy`
