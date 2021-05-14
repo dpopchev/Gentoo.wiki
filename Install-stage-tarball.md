@@ -22,7 +22,7 @@ If the live medium is somehow off.
 - [mirrors](https://www.gentoo.org/downloads/mirrors/)
 
 ```bash
-wget ${LINK}
+wget ${TARBALL_LINK}
 ```
 
 [Verify and validate](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Stage#Verifying_and_validating)
