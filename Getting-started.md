@@ -12,5 +12,5 @@ emerge --ask gentoo-firmware
 
 Get some tools
 ```bash
-emerge -av lshw lspci lsusb pciutils
+emerge -av lshw pciutils usbutils
 ```
