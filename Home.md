@@ -48,5 +48,5 @@ Main resources:
 
 #### [General tools](https://github.com/dpopchev/Gentoo/wiki/General-tools)
 
-#### [Finishing touches](https://github.com/dpopchev/Gentoo/wiki/Update-world)
+#### [Update world](https://github.com/dpopchev/Gentoo/wiki/Update-world)
 
