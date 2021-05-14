@@ -60,4 +60,5 @@ Main resources:
 ### [Hardware detection](https://github.com/dpopchev/Gentoo/wiki/Hardware-detection-tools)
 ### [Live CD module look up](https://github.com/dpopchev/Gentoo/wiki/Live-CD-loaded-modules-look-up)
 ### [Menuconfig navigation](https://github.com/dpopchev/Gentoo/wiki/Menuconfig-navigation)
-### [Required options](https://github.com/dpopchev/Gentoo/wiki/Required-options)
+### [Minimum required options](https://github.com/dpopchev/Gentoo/wiki/Required-options)
+### [USB support](https://github.com/dpopchev/Gentoo/wiki/USB-support)
