@@ -1,0 +1,1 @@
+[Gentoo wiki](https://wiki.gentoo.org/wiki/Kernel/Gentoo_Kernel_Configuration_Guide#Multiprocessor.2C_hyper-threading.2C_and_multi-core_systems)
