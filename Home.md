@@ -20,6 +20,12 @@ Main resources:
 ### [Install stage tarball](https://github.com/dpopchev/Gentoo/wiki/Install-stage-tarball)
 
 ### [Installing the Gentoo base system](https://github.com/dpopchev/Gentoo/wiki/Installing-the-Gentoo-base-system)
+- [Mount filesystems](https://github.com/dpopchev/Gentoo/wiki/Mounting-the-necessary-filesystems)
+- [Copy DNS info](https://github.com/dpopchev/Gentoo/wiki/Copy-DNS-info)
+- [Chroot](https://github.com/dpopchev/Gentoo/wiki/Entering-the-new-environment)
+- **NOTE** Subsequent commands assume working in the chroot env, if not otherwise said.
+- [Portage ebuild repo](https://github.com/dpopchev/Gentoo/wiki/Portage-ebuild-repository)
+- [Get some software](https://github.com/dpopchev/Gentoo/wiki/Get-favorite--editor)
 
 ### Localization
 - [Timezone](https://github.com/dpopchev/Gentoo/wiki/Timezone)
