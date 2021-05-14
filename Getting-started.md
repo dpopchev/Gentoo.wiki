@@ -23,4 +23,5 @@ Menuconfig key strokes
 - `y` -- compile and include this feature inside of the kernel
 - `m` -- compile this feature as a module, separate from the kernel
 - `n` -- do not compile feature
-- `/` -- search configuration parameter
+- `/` -- search configuration parameter;
+- `0-9` -- after search, jump to the config option the number is poinitnig
