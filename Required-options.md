@@ -1,3 +1,5 @@
+[Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Kernel#Activating_required_options)
+
 ```bash
 grep -Pi gentoo /usr/src/linux/.config # Gentoo specific options
 grep -Pi devtmpfs !$ # file system to mount /dev
