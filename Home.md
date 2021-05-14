@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 Gentoo installation cheat sheet in form of code snippets and hyperlinks.
 
@@ -8,18 +8,18 @@ Main resources:
 - [Gentoo mirrors](https://www.gentoo.org/downloads/mirrors)
 - [Gentoo installation alternatives](https://wiki.gentoo.org/wiki/Installation_alternatives)
 
-## ToC in ordered steps for installation:
+# ToC in ordered steps for installation:
 
-### [Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
+## [Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
 
-### [Preparing the disks](https://github.com/dpopchev/Gentoo/wiki/Preparing-the-disks)
+## [Preparing the disks](https://github.com/dpopchev/Gentoo/wiki/Preparing-the-disks)
 - [Partitioning](https://github.com/dpopchev/Gentoo/wiki/Partitioning)
 - [Create filesystems](https://github.com/dpopchev/Gentoo/wiki/Create-filesystems)
 - [Root and swap](https://github.com/dpopchev/Gentoo/wiki/Root-and-swap-partition)
 
-### [Install stage tarball](https://github.com/dpopchev/Gentoo/wiki/Install-stage-tarball)
+## [Install stage tarball](https://github.com/dpopchev/Gentoo/wiki/Install-stage-tarball)
 
-### [Installing the Gentoo base system](https://github.com/dpopchev/Gentoo/wiki/Installing-the-Gentoo-base-system)
+## [Installing the Gentoo base system](https://github.com/dpopchev/Gentoo/wiki/Installing-the-Gentoo-base-system)
 - [Mount filesystems](https://github.com/dpopchev/Gentoo/wiki/Mounting-the-necessary-filesystems)
 - [Copy DNS info](https://github.com/dpopchev/Gentoo/wiki/Copy-DNS-info)
 - [Chroot](https://github.com/dpopchev/Gentoo/wiki/Entering-the-new-environment)
@@ -27,13 +27,13 @@ Main resources:
 - [Portage ebuild repo](https://github.com/dpopchev/Gentoo/wiki/Portage-ebuild-repository)
 - [Get some software](https://github.com/dpopchev/Gentoo/wiki/Get-favorite--editor)
 
-### Localization
+## Localization
 - [Timezone](https://github.com/dpopchev/Gentoo/wiki/Timezone)
 - [Locales](https://github.com/dpopchev/Gentoo/wiki/Locales)
 
-### [Portage config](https://github.com/dpopchev/Gentoo/wiki/Portage-config)
+## [Portage config](https://github.com/dpopchev/Gentoo/wiki/Portage-config)
 
-#### make.conf
+### make.conf
 - [ACCEPT_KEYWORDS](https://github.com/dpopchev/Gentoo/wiki/Accept-keywords)
 - [ACCEPT_LICENSE](https://github.com/dpopchev/Gentoo/wiki/Accept-license)
 - [GCC optimization flags](https://github.com/dpopchev/Gentoo/wiki/GCC--optimization-flags)
@@ -44,13 +44,12 @@ Main resources:
 - [GENTOO_MIRRORS](https://github.com/dpopchev/Gentoo/wiki/Mirrors)
 - [USE](https://github.com/dpopchev/Gentoo/wiki/Use)
 
-#### [Profile](https://github.com/dpopchev/Gentoo/wiki/Profile)
+### [Profile](https://github.com/dpopchev/Gentoo/wiki/Profile)
 
-#### [Per package USE flag control](https://github.com/dpopchev/Gentoo/wiki/Per-package-USE-flag-control)
+### [Per package USE flag control](https://github.com/dpopchev/Gentoo/wiki/Per-package-USE-flag-control)
 
-#### [General tools](https://github.com/dpopchev/Gentoo/wiki/General-tools)
+### [General tools](https://github.com/dpopchev/Gentoo/wiki/General-tools)
 
-#### [Package sets](https://github.com/dpopchev/Gentoo/wiki/Package-sets)
+### [Package sets](https://github.com/dpopchev/Gentoo/wiki/Package-sets)
 
-#### [Update world set](https://github.com/dpopchev/Gentoo/wiki/Update-world)
-
+### [Update world set](https://github.com/dpopchev/Gentoo/wiki/Update-world)
