@@ -1,4 +1,5 @@
 [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Disks#Partitioning_the_disk_with_GPT_for_UEFI)
+[Grub](https://wiki.gentoo.org/wiki/GRUB2#UEFI_with_GPT)
 
 Target partitioning
 - GPT table
@@ -11,6 +12,7 @@ Notes:
 - [Partition tool `parted`](https://wiki.archlinux.org/title/Parted)
 - [On optimal partitioning](https://rainbow.chard.org/2013/01/30/how-to-align-partitions-for-best-performance-using-parted/)
 - [Swap disabaling line inspired by](https://stackoverflow.com/a/35165216/3169522)
+- see grub link, may not need mount /boot, but sub dir of boot, e.g. efi, to vfat
 
 List storage devices with their filesystem types.
 ```bash
