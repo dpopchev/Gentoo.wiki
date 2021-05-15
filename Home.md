@@ -73,3 +73,4 @@ Main resources:
 
 ### [fstab](https://github.com/dpopchev/Gentoo/wiki/fstab)
 ### [Host and domain](https://github.com/dpopchev/Gentoo/wiki/Host-and-domain-information)
+### [Network management](https://github.com/dpopchev/Gentoo/wiki/Network-management)
