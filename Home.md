@@ -70,3 +70,5 @@ Main resources:
 ### [Compile and install](https://github.com/dpopchev/Gentoo/wiki/Compile-and-install)
 
 ## Configure the system
+
+### [fstab](https://github.com/dpopchev/Gentoo/wiki/fstab)
