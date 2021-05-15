@@ -12,3 +12,7 @@ DHCP should be default, but if other options need to be set see above resources:
 cat /etc/conf.d/net
 No such file or directory
 ```
+
+```bash
+cat /etc/hosts # if you any host info
+```
