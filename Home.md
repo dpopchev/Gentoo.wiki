@@ -72,3 +72,4 @@ Main resources:
 ## Configure the system
 
 ### [fstab](https://github.com/dpopchev/Gentoo/wiki/fstab)
+### [Host and domain](https://github.com/dpopchev/Gentoo/wiki/Host-and-domain-information)
