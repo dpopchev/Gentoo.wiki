@@ -41,6 +41,7 @@ Main resources:
 - [FEATURES](https://github.com/dpopchev/Gentoo/wiki/Portage-features)
 - [EMERGE_DEFAULT_OPTS](https://github.com/dpopchev/Gentoo/wiki/Emerge-default-options)
 - [MAKEOPTS](https://github.com/dpopchev/Gentoo/wiki/Makeopts)
+- [GRUB_PLATFORMS](https://github.com/dpopchev/Gentoo/wiki/GRUB_PLATFORMS)
 - [GENTOO_MIRRORS](https://github.com/dpopchev/Gentoo/wiki/Mirrors)
 - [USE](https://github.com/dpopchev/Gentoo/wiki/Use)
 
