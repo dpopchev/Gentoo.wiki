@@ -5,4 +5,5 @@
 ```bash
 euse -E logrotate -p app-admin/sysklogd
 emerge -a sysklogd
+rc-update add sysklogd default
 ```
