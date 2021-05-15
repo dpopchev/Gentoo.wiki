@@ -76,4 +76,6 @@ Main resources:
 ### [Network management](https://github.com/dpopchev/Gentoo/wiki/Network-management)
 ### [rc.conf](https://github.com/dpopchev/Gentoo/wiki/rc.conf)
 ### [System time](https://github.com/dpopchev/Gentoo/wiki/System-time)
+### [System logger](https://github.com/dpopchev/Gentoo/wiki/System-logger)
+### [Cron](https://github.com/dpopchev/Gentoo/wiki/Cron)
 ### [Users](https://github.com/dpopchev/Gentoo/wiki/Users)
