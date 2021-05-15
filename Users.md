@@ -1,0 +1,6 @@
+#### Root
+```bash
+passwd
+```
+
+#### Users
