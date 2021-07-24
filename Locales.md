@@ -19,8 +19,7 @@ locale-gen
 Select
 ```bash
 eselect locale list
-eselect locale set 4
-eselect locale show
+eselect locale set ${YOUR_CHOICE}
 env-update
 source /etc/profile
 export PS1="(chroot) ${PS1}
