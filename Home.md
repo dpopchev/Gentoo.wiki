@@ -25,18 +25,21 @@ Main resources:
 - [Unpack tarball](https://github.com/dpopchev/Gentoo/wiki/Install-stage-tarball#Download-tarball)
 
 # [Installing the Gentoo base system](https://github.com/dpopchev/Gentoo/wiki/Installing-the-Gentoo-base-system)
-- [Mount filesystems](https://github.com/dpopchev/Gentoo/wiki/Mounting-the-necessary-filesystems)
-- [Copy DNS info](https://github.com/dpopchev/Gentoo/wiki/Copy-DNS-info)
-- [Chroot](https://github.com/dpopchev/Gentoo/wiki/Entering-the-new-environment)
-- **NOTE** Subsequent commands assume working in the chroot env, if not otherwise said.
-- [Portage ebuild repo](https://github.com/dpopchev/Gentoo/wiki/Portage-ebuild-repository)
-- [Get some software](https://github.com/dpopchev/Gentoo/wiki/Get-favorite--editor)
+- [Mount filesystems](https://github.com/dpopchev/Gentoo/wiki/Installing-the-Gentoo-base-system#Mounting-the-filesystems)
+- [Copy DNS info](https://github.com/dpopchev/Gentoo/wiki/Installing-the-Gentoo-base-system#Copy-DNS-info)
+- [Chroot](https://github.com/dpopchev/Gentoo/wiki/Installing-the-Gentoo-base-system#Chroot)
 
-## Localization
-- [Timezone](https://github.com/dpopchev/Gentoo/wiki/Timezone)
-- [Locales](https://github.com/dpopchev/Gentoo/wiki/Locales)
+**NOTE** Subsequent commands assume working in the chroot env, if not otherwise said.
 
-## [Portage config](https://github.com/dpopchev/Gentoo/wiki/Portage-config)
+- [Portage ebuild repo](https://github.com/dpopchev/Gentoo/wiki/Installing-the-Gentoo-base-system#Portage-ebuild-repository)
+- [Get some software](https://github.com/dpopchev/Gentoo/wiki/Installing-the-Gentoo-base-system#Get-some-software)
+
+# [Localization](https://github.com/dpopchev/Gentoo/wiki/Localization)
+
+- [Timezone](https://github.com/dpopchev/Gentoo/wiki/Localization#Timmezone)
+- [Locales](https://github.com/dpopchev/Gentoo/wiki/Localization#Locales)
+
+# [Portage config](https://github.com/dpopchev/Gentoo/wiki/Portage-config)
 
 ### make.conf
 - [ACCEPT_KEYWORDS](https://github.com/dpopchev/Gentoo/wiki/Accept-keywords)
