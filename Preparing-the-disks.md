@@ -1,8 +1,12 @@
-# Preparing the disks
+# Previous step
 
-Resources
+[Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
+
+# Resources
 
 - [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Disks)
+
+# Guide
 
 The wiki presumes typical partition setup:
 
@@ -10,10 +14,6 @@ The wiki presumes typical partition setup:
 - EFI partition of 512MB
 - linux-swap of size of the RAM
 - '/' is mounted at single partition
-
-## Previous step
-
-[Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
 
 ## Recommended
 
