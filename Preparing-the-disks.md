@@ -72,3 +72,28 @@ parted /dev/sda mkpart efi fat32 1MiB 512MiB set 1 esp on
 parted /dev/sda mkpart swap linux-swap 512MiB 8GiB
 parted /dev/sda mkpart gentoo ext4 8GiB 100%
 ```
+
+[`parted` does not create filesystems, only uses the info to optimize partitions.](https://wiki.archlinux.org/title/Parted#Partition_schemes)
+
+### Create filesystems
+
+```bash
+mkfs.vfat -F 32 /dev/sda1   # efi
+mkfs.ext4 /dev/sda3         # / of gentoo
+mkswap /dev/sda2            # swap
+```
+
+### Root and swap
+
+[Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Disks#Activating_the_swap_partition)
+
+Activate swap
+```bash
+swapon /dev/sda2    
+```
+
+Mount root partition
+```bash
+mkdir --parents /mnt/gentoo && mount /dev/sda3 /mnt/gentoo 
+```
+
