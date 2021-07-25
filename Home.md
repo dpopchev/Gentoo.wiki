@@ -16,7 +16,7 @@ Main resources:
 - [Recommended](https://github.com/dpopchev/Gentoo/wiki/Preparing-the-disks#Recommended)
 - [Partitioning](https://github.com/dpopchev/Gentoo/wiki/Preparing-the-disks#Partitioning)
 - [Create filesystems](https://github.com/dpopchev/Gentoo/wiki/Preparing-the-disks#Create-filesystems)
-- [Root and swap](https://github.com/dpopchev/Gentoo/wiki/Preparing-the-disks#Root-and-swap-partition)
+- [Root and swap](https://github.com/dpopchev/Gentoo/wiki/Preparing-the-disks#Root-and-swap)
 
 # [Install stage tarball](https://github.com/dpopchev/Gentoo/wiki/Install-stage-tarball)
 
