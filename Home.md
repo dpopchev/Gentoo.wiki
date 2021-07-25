@@ -20,6 +20,10 @@ Main resources:
 
 # [Install stage tarball](https://github.com/dpopchev/Gentoo/wiki/Install-stage-tarball)
 
+- [Update date and time](https://github.com/dpopchev/Gentoo/wiki/Install-stage-tarball#Update-date-and-time)
+- [Download tarball](https://github.com/dpopchev/Gentoo/wiki/Install-stage-tarball#Download-tarball)
+- [Unpack tarball](https://github.com/dpopchev/Gentoo/wiki/Install-stage-tarball#Download-tarball)
+
 # [Installing the Gentoo base system](https://github.com/dpopchev/Gentoo/wiki/Installing-the-Gentoo-base-system)
 - [Mount filesystems](https://github.com/dpopchev/Gentoo/wiki/Mounting-the-necessary-filesystems)
 - [Copy DNS info](https://github.com/dpopchev/Gentoo/wiki/Copy-DNS-info)
