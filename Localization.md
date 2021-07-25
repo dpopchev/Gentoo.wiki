@@ -43,3 +43,7 @@ export PS1="(chroot) ${PS1}
 ```
 
 Use `L10N` in to specify extra localization support, commonly used for downloads of additional language packs by packages. [Gentoo wiki](https://wiki.gentoo.org/wiki/Localization/Guide#L10N)
+
+# Next step
+
+[Portage config](https://github.com/dpopchev/Gentoo/wiki/Portage-config)
