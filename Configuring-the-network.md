@@ -1,10 +1,8 @@
-# Configuring the network
-
-Resources:
+# Resources:
 
 - [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Networking)
 
-## Setup interface
+# Setup interface
 
 Applicable if installation using minimal Gentoo Live CD.
 
@@ -17,6 +15,6 @@ net-setup ${NET_INTERFACE}
 
 [Check for summary of methods](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Networking#Default:_Using_net-setup)
 
-## Next step
+# Next step
 
 [Preparing the disks](https://github.com/dpopchev/Gentoo/wiki/Preparing-the-disks)
