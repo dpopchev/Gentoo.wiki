@@ -97,3 +97,6 @@ Mount root partition
 mkdir --parents /mnt/gentoo && mount /dev/sda3 /mnt/gentoo 
 ```
 
+## Next step
+
+[Install stage tarball](https://github.com/dpopchev/Gentoo/wiki/Install-stage-tarball)
