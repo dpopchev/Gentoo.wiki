@@ -132,3 +132,7 @@ emerge --sync --quiet
 ```bash
 emerge -av vim
 ```
+
+# Next step
+
+[Localization](https://github.com/dpopchev/Gentoo/wiki/Localization)
