@@ -218,3 +218,58 @@ Resources:
 - [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Base#Configuring_the_USE_variable)
 - [use flag index](https://www.gentoo.org/support/use-flags/)
 - [use flag dev manual](https://dev.gentoo.org/~gokturk/devmanual/head/general-concepts/use-flags/index.html)
+
+### Per package control
+
+Resources:
+- [Gentoo wiki](https://wiki.gentoo.org/wiki//etc/portage/package.use)
+- [Gentoo wiki USE](https://wiki.gentoo.org/wiki/Handbook:Parts/Working/USE#Declaring_USE_flags_for_individual_packages)
+
+Since `emerge` option --autounmask-write writes autounmask features into the corresponding config files. If the corresponding package.* is a directory, changes are written to the lexicographically last file in this directory.[source](https://wiki.gentoo.org/wiki/Knowledge_Base:Autounmask-write)
+
+```bash
+for d in /etc/portage/package.*; do touch $d/zzz_autounmask; done
+```
+
+FAQ
+- [Cleaning package.* from unused entries](https://wiki.gentoo.org/wiki/User:Tillschaefer/cleanup_package)
+- [Find obsolete USE flags in package.use](https://forums.gentoo.org/viewtopic-t-897206-start-11.html)
+
+# Profile
+
+Resources:
+- [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Base#Choosing_the_right_profile)
+- [Gentoo wiki](https://wiki.gentoo.org/wiki/Profile_(Portage))
+
+A profile is a building block for any Gentoo system. Not only does it specify default values for USE, CFLAGS, and other important variables, it also locks the system to a certain range of package versions
+
+```bash
+eselect profile list
+eselect profile set 5 # generic desktop
+eselect profile show
+```
+
+# Package sets
+
+[Source](https://wiki.gentoo.org/wiki/Package_sets)
+
+```bash
+emerge --list-sets
+```
+
+# Update world
+
+[Source](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Base#Updating_the_.40world_set)
+
+Better update world set after setting profile.
+
+Play with `euse` or others to fine tune default USE flags and similar, e.g.
+
+```bash
+# drop support for main DE if they will not be used
+euse -D gnome kde plasma xfce 
+```
+
+```bash
+emerge --ask --verbose --update --deep --newuse @world
+```
