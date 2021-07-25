@@ -12,7 +12,7 @@ The wiki presumes typical partition setup:
 
 - GPT table
 - EFI partition of 512MB
-- linux-swap of size of the RAM
+- swap of size comparable with the RAM
 - '/' is mounted at single partition
 
 ## Recommended
