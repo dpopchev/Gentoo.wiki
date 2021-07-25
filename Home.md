@@ -1,16 +1,15 @@
 # Introduction
 
-Gentoo installation cheat sheet in form of code snippets and hyperlinks.
+Gentoo installation cheat sheet focused on code snippets and hyperlinks to resources.
 
 Main resources:
+
 - [Handbook amd64](https://wiki.gentoo.org/wiki/Handbook:AMD64)
 - [Gentoo downloads](https://www.gentoo.org/downloads/)
 - [Gentoo mirrors](https://www.gentoo.org/downloads/mirrors)
 - [Gentoo installation alternatives](https://wiki.gentoo.org/wiki/Installation_alternatives)
 
-# ToC in ordered steps for installation:
-
-## [Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
+# [Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
 
 ## [Preparing the disks](https://github.com/dpopchev/Gentoo/wiki/Preparing-the-disks)
 - [Partitioning](https://github.com/dpopchev/Gentoo/wiki/Partitioning)
