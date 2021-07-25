@@ -28,33 +28,30 @@ man make.conf
 
 ## ACCEPT_KEYWORDS
 
-Resources:
-- [Gentoo wiki](https://wiki.gentoo.org/wiki/ACCEPT_KEYWORDS)
-- [Gentoo knowledge base](https://wiki.gentoo.org/wiki/Knowledge_Base:Accepting_a_keyword_for_all_packages)
-
 Stable packages
 ```bash
 grep -Pi accept_keywords /etc/portage/make.conf
 ACCEPT_KEYWORDS="amd64"
+# stable packages
+# ~amb64 would allow bleeding edge of them all
 ```
 
-## ACCEPT_LICENSE
-
 Resources:
-- [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Base#Optional:_Configuring_the_ACCEPT_LICENSE_variable)
-- [Gentoo wiki](https://wiki.gentoo.org/wiki//etc/portage/make.conf#ACCEPT_LICENSE)
+- [Gentoo wiki](https://wiki.gentoo.org/wiki/ACCEPT_KEYWORDS)
+- [Gentoo knowledge base](https://wiki.gentoo.org/wiki/Knowledge_Base:Accepting_a_keyword_for_all_packages)
+
+## ACCEPT_LICENSE
 
 ```bash
 grep -Pi accept_license /etc/portage/make.conf
 ACCEPT_LICENSE="-* @FREE"
 ```
 
-## GCC optimization flags
-
 Resources:
-- [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Stage#CFLAGS_and_CXXFLAGS)
-- [Gentoo gcc optimization wiki](https://wiki.gentoo.org/wiki/GCC_optimization)
-- [Gentoo safe cflags wiki](https://wiki.gentoo.org/wiki/Safe_CFLAGS)
+- [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Base#Optional:_Configuring_the_ACCEPT_LICENSE_variable)
+- [Gentoo wiki](https://wiki.gentoo.org/wiki//etc/portage/make.conf#ACCEPT_LICENSE)
+
+## GCC optimization flags
 
 ```bash
 grep -iP flags /etc/portage/make.conf
@@ -66,6 +63,11 @@ CXXFLAGS="${COMMON_FLAGS}"
 FCFLAGS="${COMMON_FLAGS}"
 FFLAGS="${COMMON_FLAGS}"
 ```
+
+Resources:
+- [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Stage#CFLAGS_and_CXXFLAGS)
+- [Gentoo gcc optimization wiki](https://wiki.gentoo.org/wiki/GCC_optimization)
+- [Gentoo safe cflags wiki](https://wiki.gentoo.org/wiki/Safe_CFLAGS)
 
 ### O2
 
@@ -92,12 +94,6 @@ gcc -v -E -x c /dev/null -o /dev/null -march=native 2>&1 | grep /cc1
 
 ## CPU feature flags
 
-Resources
-- [Make conf wiki](https://wiki.gentoo.org/wiki//etc/portage/make.conf#CPU_FLAGS_X86)
-- [Gentoo wiki](https://wiki.gentoo.org/wiki/CPU_FLAGS_X86)
-
-The `CPU_FLAGS_X86` variable informs Portage about the CPU flags (features) permitted by the CPU
-
 ```bash
 # get tool
 emerge --ask --oneshot app-portage/cpuid2cpuflags
@@ -107,10 +103,13 @@ perl -ni -e 'print unless /^[[:blank:]]*CPU_FLAGS_X86/' /etc/portage/make.conf
 cpuid2cpuflags | perl -pe 's/(?<=[:]\ )([\w[:blank:]]+)/"$1"/; s/[:]/\ =/;' >> /etc/portage/make.conf 
 ```
 
-## Portage features
+Resources
+- [Make conf wiki](https://wiki.gentoo.org/wiki//etc/portage/make.conf#CPU_FLAGS_X86)
+- [Gentoo wiki](https://wiki.gentoo.org/wiki/CPU_FLAGS_X86)
 
-Resources:
-[make conf wiki](https://devmanual.gentoo.org/eclass-reference/make.conf/index.html)
+The `CPU_FLAGS_X86` variable informs Portage about the CPU flags (features) permitted by the CPU
+
+## Portage features
 
 ```bash
 grep -P FEATURE /etc/make.conf
@@ -119,7 +118,10 @@ FEATURE="${FEATURE} downgrade-backup"
 FEATURE="${FEATURE} unmerge-backup"
 ```
 
+[Source](https://devmanual.gentoo.org/eclass-reference/make.conf/index.html)
+
 ### candy
+
 Enable a special progress indicator when emerge.
 
 ### downgrade-backup   
@@ -138,10 +140,6 @@ A [note](https://forums.gentoo.org/viewtopic-t-1075024-start-0.html) on build pa
 
 ## Emerge defaults
 
-Resources:
-- [Gentoo wiki](https://wiki.gentoo.org/wiki/EMERGE_DEFAULT_OPTS)
-- [man emerge](https://dev.gentoo.org/~zmedico/portage/doc/man/emerge.1.html)
-
 ```bash
 grep -P EMERGE_DEFAULT_OPTS /etc/make.conf
 EMERGE_DEFAULT_OPTS="${EMERGE_DEFAULT_OPTS} --usepkg=y"
@@ -150,6 +148,10 @@ EMERGE_DEFAULT_OPTS="${EMERGE_DEFAULT_OPTS} --verbose=y"
 EMERGE_DEFAULT_OPTS="${EMERGE_DEFAULT_OPTS} --keep-going=y"
 EMERGE_DEFAULT_OPTS="${EMERGE_DEFAULT_OPTS} --jobs=${NPROC} --load-average=${NPROC}"
 ```
+
+Resources:
+- [Gentoo wiki](https://wiki.gentoo.org/wiki/EMERGE_DEFAULT_OPTS)
+- [man emerge](https://dev.gentoo.org/~zmedico/portage/doc/man/emerge.1.html)
 
 ### --usepkg=y
 
@@ -179,16 +181,16 @@ Consider to test in feature (consider it will block the default `--autounmask-us
 
 ## Makeopts
 
+```
+grep -P MAKEOPTS /etc/make.conf
+MAKEOPTS="--jobs=${NPROC} --load-average=${NPROC}"
+```
+
 Resources:
 - [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Stage#MAKEOPTS)
 - [Gentoo wiki](https://wiki.gentoo.org/wiki/MAKEOPTS)
 - [Optimal value makeopts](https://blogs.gentoo.org/ago/2013/01/14/makeopts-jcore-1-is-not-the-best-optimization/)
 - [Optimal value makeopts and emerge paralllels](https://www.preney.ca/paul/archives/341)
-
-```
-grep -P MAKEOPTS /etc/make.conf
-MAKEOPTS="--jobs=${NPROC} --load-average=${NPROC}"
-```
 
 ### --jobs=${NPROC} --load-average=${NPROC}
 
@@ -221,15 +223,15 @@ Resources:
 
 ### Per package control
 
-Resources:
-- [Gentoo wiki](https://wiki.gentoo.org/wiki//etc/portage/package.use)
-- [Gentoo wiki USE](https://wiki.gentoo.org/wiki/Handbook:Parts/Working/USE#Declaring_USE_flags_for_individual_packages)
-
 Since `emerge` option --autounmask-write writes autounmask features into the corresponding config files. If the corresponding package.* is a directory, changes are written to the lexicographically last file in this directory.[source](https://wiki.gentoo.org/wiki/Knowledge_Base:Autounmask-write)
 
 ```bash
 for d in /etc/portage/package.*; do touch $d/zzz_autounmask; done
 ```
+
+Resources:
+- [Gentoo wiki](https://wiki.gentoo.org/wiki//etc/portage/package.use)
+- [Gentoo wiki USE](https://wiki.gentoo.org/wiki/Handbook:Parts/Working/USE#Declaring_USE_flags_for_individual_packages)
 
 FAQ
 - [Cleaning package.* from unused entries](https://wiki.gentoo.org/wiki/User:Tillschaefer/cleanup_package)
@@ -237,34 +239,29 @@ FAQ
 
 # Profile
 
-Resources:
-- [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Base#Choosing_the_right_profile)
-- [Gentoo wiki](https://wiki.gentoo.org/wiki/Profile_(Portage))
-
-A profile is a building block for any Gentoo system. Not only does it specify default values for USE, CFLAGS, and other important variables, it also locks the system to a certain range of package versions
-
 ```bash
 eselect profile list
 eselect profile set 5 # generic desktop
 eselect profile show
 ```
 
-# Package sets
+Resources:
+- [Handbook](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Base#Choosing_the_right_profile)
+- [Gentoo wiki](https://wiki.gentoo.org/wiki/Profile_(Portage))
 
-[Source](https://wiki.gentoo.org/wiki/Package_sets)
+A profile is a building block for any Gentoo system. Not only does it specify default values for USE, CFLAGS, and other important variables, it also locks the system to a certain range of package versions
+
+# Package sets
 
 ```bash
 emerge --list-sets
 ```
 
+[Source](https://wiki.gentoo.org/wiki/Package_sets)
+
 # Update world
 
-[Source](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Base#Updating_the_.40world_set)
-
-Better update world set after setting profile.
-
 Play with `euse` or others to fine tune default USE flags and similar, e.g.
-
 ```bash
 # drop support for main DE if they will not be used
 euse -D gnome kde plasma xfce 
@@ -273,3 +270,6 @@ euse -D gnome kde plasma xfce
 ```bash
 emerge --ask --verbose --update --deep --newuse @world
 ```
+
+Better update world set after setting profile.
+[Source](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Base#Updating_the_.40world_set)
