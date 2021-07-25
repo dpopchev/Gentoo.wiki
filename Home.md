@@ -19,7 +19,7 @@ Main resources:
 
 # [Install stage tarball](https://github.com/dpopchev/Gentoo/wiki/Install-stage-tarball)
 
-## [Installing the Gentoo base system](https://github.com/dpopchev/Gentoo/wiki/Installing-the-Gentoo-base-system)
+# [Installing the Gentoo base system](https://github.com/dpopchev/Gentoo/wiki/Installing-the-Gentoo-base-system)
 - [Mount filesystems](https://github.com/dpopchev/Gentoo/wiki/Mounting-the-necessary-filesystems)
 - [Copy DNS info](https://github.com/dpopchev/Gentoo/wiki/Copy-DNS-info)
 - [Chroot](https://github.com/dpopchev/Gentoo/wiki/Entering-the-new-environment)
