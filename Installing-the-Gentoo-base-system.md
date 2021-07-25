@@ -55,7 +55,7 @@ chmod 1777 /dev/shm
 ```
 
 ### Ubuntu live cd
-[Source](https://wiki.gentoo.org/wiki/Installation_alternatives#Installation_instructions) regarding [Python bug for broken `sem_open()`](https://bugs.gentoo.org/496328)
+[Source](https://wiki.gentoo.org/wiki/Installation_alternatives#Installation_instructions) regarding Python [bug](https://bugs.gentoo.org/496328) for broken `sem_open()`
 
 ```bash
 mount --rbind /run/shm /mnt/gentoo/run/shm
