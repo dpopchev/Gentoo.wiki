@@ -13,6 +13,7 @@ Applicable if installation using minimal Gentoo Live CD.
 ip addr
 # auto config should work fine
 net-setup ${NET_INTERFACE}                 
+```
 
 [Check for summary of methods](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Networking#Default:_Using_net-setup)
 
