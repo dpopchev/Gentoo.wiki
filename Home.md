@@ -13,7 +13,7 @@ Installation steps follow mainly the Gentoo handbook, presuming amd64 architectu
 
 ## First step
 
-[Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-networt)
+[Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
 
 # [Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
 
