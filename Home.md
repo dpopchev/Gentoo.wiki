@@ -9,7 +9,7 @@ General resources:
 - [Gentoo mirrors](https://www.gentoo.org/downloads/mirrors)
 - [Gentoo installation alternatives](https://wiki.gentoo.org/wiki/Installation_alternatives)
 
-Structure follows mainly the installation handbook. 
+Installation steps follow mainly the Gentoo handbook, presuming amd64 architecture. 
 
 # [Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
 
