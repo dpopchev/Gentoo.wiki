@@ -9,7 +9,11 @@ General resources:
 - [Gentoo mirrors](https://www.gentoo.org/downloads/mirrors)
 - [Gentoo installation alternatives](https://wiki.gentoo.org/wiki/Installation_alternatives)
 
-Installation steps follow mainly the Gentoo handbook, presuming amd64 architecture. 
+Installation steps follow mainly the Gentoo handbook, presuming amd64 architecture.
+
+## First step
+
+[Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-networt)
 
 # [Configuring the network](https://github.com/dpopchev/Gentoo/wiki/Configuring-the-network)
 
