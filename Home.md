@@ -1,6 +1,6 @@
 # Introduction
 
-Gentoo installation cheat sheet focused on code snippets and hyperlinks to resources.
+Gentoo installation cheat sheet with emphasize on code snippets and their sources.
 
 Main resources:
 
